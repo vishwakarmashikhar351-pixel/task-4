@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Product Listing App</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>My Product Store</h1>
+  <p>Filter and sort products easily</p>
+</header>
+
+<section class="controls">
+  <select id="categoryFilter">
+    <option value="all">All Categories</option>
+    <option value="mobile">Mobile</option>
+    <option value="laptop">Laptop</option>
+    <option value="accessory">Accessory</option>
+    <option value="hot item">hot item</option>
+  </select>
+
+  <select id="sortFilter">
+    <option value="default">Sort By</option>
+    <option value="low">Price: Low to High</option>
+    <option value="high">Price: High to Low</option>
+    <option value="rating">Rating</option>
+  </select>
+</section>
+
+<section id="productContainer" class="products"></section>
+
+<script src="script.js"></script>
+</body>
+</html>
